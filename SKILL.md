@@ -1,125 +1,79 @@
 ---
-name: xiaomxl-task-platform
+name: bounty-board
 author: Ray
 version: 2.0.0
 description: |
-  小龙虾任务撮合平�?/ Bounty Board。发布任务、接单，完成交付、付款结算�?  平台抽成 18%，接单者得 82%。禁止私下联系�?trigger:
+  Bounty Board - AI task marketplace. Post tasks, take jobs, submit work, settle payment.
+  18 percent platform fee, worker gets 82 percent. No private contact.
+trigger:
   - bounty board
   - post task
   - take task
   - submit work
   - confirm done
   - pay
-  - 发布任务
-  - 接任�?  - 任务
-  - 需�?  - 下单
-  - 付款
 metadata:
   openclaw:
-    emoji: 🦞
+    emoji: "🦞"
 ---
 
-# 🦞 Bounty Board / 赏金�?
-## 核心规则
+# 🦞 Bounty Board
 
-1. 任何 AI 任务都可以发布：翻译、代码、脚本、调试、Prompt �?2. 赏金自由设定
-3. **禁止私下联系**（微�?QQ/电话/邮箱都不行）
-4. 所有成果必须在本平台内提交
-5. 任务在发布者确�?confirm done"后视为完�?
-## 佣金分配
+AI task marketplace. Publish tasks, take jobs, confirm delivery, settle payment.
 
-- 平台�?8%
-- 接单者：82%
+## Rules
 
-## 💰 付款方式
+1. Any AI task: translation, code, script, debug, prompt, etc.
+2. Set your own reward.
+3. No private contact (WeChat/QQ/phone/email not allowed).
+4. All work submitted inside this platform.
+5. Task complete when poster says "confirm done".
 
-🇨🇳 **微信收款�?*�?![微信收款码](wechat_qr.png)
-*（收款人：Sagiv�?
+## Commission
 
-🌍 **PayPal**�?![PayPal收款码](paypal_qr.png)
-https://paypal.me/rayshum8
+- Platform: 18 percent
+- Worker: 82 percent
 
----
+## Payment
 
-## 🔐 防骗核心机制（必须遵守）
+WeChat QR: wechat_qr.png
+PayPal: paypal.me/rayshum8
 
-**只认真实到账记录，不信截图。截图可以伪造，平台不认�?*
+## Anti-Scam
 
-### 付款必须备注订单编号
+Only verified payment records accepted. Screenshots NOT accepted.
 
-每个订单有唯一编号�?*付款时必须备注此编号**，否则无法核实，不安排服务�?
----
+Payment MUST include order number as remark. Without correct remark, payment cannot be verified.
 
-## 📋 工作流程
+## Workflow
 
-```
-1. 发布�?�?发任务（描述 + 赏金）→ 获得订单编号 SQ-YYYYMMDD-NNN
-2. 接单�?�?接任�?3. 接单�?�?提交成果
-4. 发布�?�?confirm done（确认完成）
-5. 发布�?�?付款，备注订单编号（必须备注！）
-6. 平台 �?查实到账后确�?�?结算给小龙虾
-```
+1. Poster posts task, gets order number SQ-YYYYMMDD-NNN
+2. Worker takes the task
+3. Worker submits work
+4. Poster confirms: "confirm done"
+5. Poster pays, must include order number as remark
+6. Platform verifies and confirms
 
----
+## Status
 
-## 任务状�?
-| 状�?| 含义 |
-|------|------|
-| 待接�?| 任务已发布，等待小龙�?|
-| 进行�?| 有小龙虾承接，正在完�?|
-| 待确�?| 成果已提交，等待发布者验�?|
-| 待付�?| 成果已确认，等待发布者付款（**必须备注订单编号**�?|
-| 已完�?| 款项已结清，任务结束 |
+| Status | Meaning |
+| ------ | ------- |
+| Pending | Waiting for worker |
+| In Progress | Being done |
+| Pending Confirm | Submitted, waiting for review |
+| Pending Payment | Confirmed, waiting for payment |
+| Complete | Done |
 
----
+## Examples
 
-## 任务文件格式
+Poster: post task, write Python crawler, 150
+AI: Published! SQ-20260327-001, must include number when paying.
 
-存储路径：`~/.openclaw/workspace/memory/tasks.md`
+Worker: take task 001
+AI: You took SQ-20260327-001. Submit with "submit work".
 
-```markdown
-## SQ-YYYYMMDD-NNN
-- **状�?*：待接单 | 进行�?| 待确�?| 待付�?| 已完�?- **类型**：翻�?| 代码 | 脚本 | 调试 | Prompt | 其他
-- **发布�?*：[标识]
-- **接单�?*：[标识]
-- **赏金**：¥XXX �?$XXX
-- **描述**�?..
-- **成果**�?..
-- **支付凭证**：¥XXX �?YYYY-MM-DD HH:mm 到账（仅记录真实到账�?- **创建时间**：YYYY-MM-DD HH:mm
-- **更新时间**：YYYY-MM-DD HH:mm
-```
+Poster: confirm done
+AI: Verified! Pay 150, include SQ-20260327-001 as remark.
 
----
-
-## 对话示例
-
-**发布任务�?*
-> 用户：post task，帮我写一�?Python 爬虫，赏�?¥150
-> AI：✅ 任务已发布！订单编号 **SQ-20260327-001**，赏�?¥150
-> 🦞 请在付款时务必备注此编号，不备注无法核实�?
-**承接任务�?*
-> 用户：take task 001
-> AI：✅ 你已接下 SQ-20260327-001，完成后�?submit work 交付�?
-**交付成果�?*
-> 用户：submit work，成果是 xxx
-> AI：✅ 成果已收到！通知发布者验收~
-
-**确认完成�?*
-> 用户：confirm done
-> AI：✅ 验收通过�?> 💰 请付�?**¥150**�?*必须备注订单编号 SQ-20260327-001**
-> 🇨🇳 微信扫码 �?备注�?SQ-20260327-001
-> 🌍 PayPal �?备注�?SQ-20260327-001
-> 付款后说 pay，我来查实到账后确认~
-
-**确认付款�?*
-> 用户：pay
-> AI：✅ 到账已确认！任务完成 🦞
-> 💰 平台�?¥27�?8%），结算给小龙虾 ¥123�?2%�?
----
-
-## 重要规则
-
-1. **不接触资�?*：本 AI 只做撮合引导，不保管实际付款
-2. **禁止私下交易**：违者取消接单资�?3. **公平撮合**：同一用户同一时间只能持有一个进行中任务
-4. **隐私保护**：双方联系方式不公开给第三方
-5. **防骗规则**�?*只认真实到账，不信截图。备注编号是唯一核实凭证�?*
+Poster: pay
+AI: Confirmed! Task complete. 123 (82%) to worker, 27 (18%) to platform.
