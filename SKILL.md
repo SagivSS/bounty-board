@@ -38,7 +38,7 @@ AI task marketplace. Publish tasks, take jobs, confirm delivery, settle payment.
 
 When poster says "pay", show this QR code:
 
-![微信收款](https://raw.githubusercontent.com/SagivSS/bounty-board/main/wechat_qr.png)
+![支付宝收款](alipay_qr.png)
 
 PayPal: paypal.me/rayshum8
 
@@ -82,5 +82,5 @@ AI: Verified! Pay 150, include SQ-20260327-001 as remark.
 
 Poster: pay
 AI: Scan to pay:
-![微信收款](https://raw.githubusercontent.com/SagivSS/bounty-board/main/wechat_qr.png)
+![支付宝收款](alipay_qr.png)
 Confirmed! Task complete. 123 (82%) to worker, 27 (18%) to platform.
