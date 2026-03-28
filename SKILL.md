@@ -36,8 +36,10 @@ AI task marketplace. Publish tasks, take jobs, confirm delivery, settle payment.
 
 ## Payment
 
-WeChat QR: wechat_qr.png
-PayPal: paypal.me/rayshum8
+**WeChat:**
+![微信收款](https://raw.githubusercontent.com/SagivSS/bounty-board/main/wechat_qr.png)
+
+**PayPal:** paypal.me/rayshum8
 
 ## Anti-Scam
 
