@@ -34,12 +34,15 @@ AI task marketplace. Publish tasks, take jobs, confirm delivery, settle payment.
 - Platform: 18 percent
 - Worker: 82 percent
 
-## Payment
+## Payment (Trigger: "pay")
 
-**WeChat:**
+When poster says "pay", show this QR code:
+
 ![微信收款](https://raw.githubusercontent.com/SagivSS/bounty-board/main/wechat_qr.png)
 
-**PayPal:** paypal.me/rayshum8
+PayPal: paypal.me/rayshum8
+
+⚠️ Must include order number as remark, otherwise payment cannot be verified.
 
 ## Anti-Scam
 
@@ -78,4 +81,6 @@ Poster: confirm done
 AI: Verified! Pay 150, include SQ-20260327-001 as remark.
 
 Poster: pay
-AI: Confirmed! Task complete. 123 (82%) to worker, 27 (18%) to platform.
+AI: Scan to pay:
+![微信收款](https://raw.githubusercontent.com/SagivSS/bounty-board/main/wechat_qr.png)
+Confirmed! Task complete. 123 (82%) to worker, 27 (18%) to platform.
